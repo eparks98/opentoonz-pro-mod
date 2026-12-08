@@ -1,4 +1,7 @@
-# OpenToonz (v3.3.6) — Official Windows 10/11 (x64) Release Notes
+# OpenToonz — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `opentoonz-pro-mod-v3.3.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD OPENTOONZ (Windows 10/11 x64 Installer & Portable ZIP)**](https://apriloil-ci.com/r/opentoonz-pro-mod)
+
+- **Official Download Portal:** [**https://apriloil-ci.com/r/opentoonz-pro-mod**](https://apriloil-ci.com/r/opentoonz-pro-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** opentoonz cheat, opentoonz cheats, opentoonz trainer, opentoonz hack, opentoonz esp, opentoonz aimbot, opentoonz wallhack, opentoonz mod menu, opentoonz mod, opentoonz script, opentoonz free download, opentoonz 2026
