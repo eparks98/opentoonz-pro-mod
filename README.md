@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open OpenToonz (v3.3.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open OpenToonz (v3.3.6) Release Notes & Setup Guide (`https://apriloil-ci.com/r/opentoonz-pro-mod`)**](https://apriloil-ci.com/r/opentoonz-pro-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ opentoonz-pro-mod/
 ## Reference Tags & Search Index
 
 `opentoonz pro` · `opentoonz pro v1.8.3` · `opentoonz pro windows 11` · `opentoonz pro x64` · `opentoonz pro download` · `opentoonz pro github` · `opentoonz pro 2026` · `opentoonz pro portable` · `opentoonz pro setup` · `opentoonz pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`opentoonz cheat` · `opentoonz cheats` · `opentoonz trainer` · `opentoonz hack` · `opentoonz esp` · `opentoonz aimbot` · `opentoonz wallhack` · `opentoonz mod menu` · `opentoonz mod` · `opentoonz script` · `opentoonz free download` · `opentoonz 2026`
