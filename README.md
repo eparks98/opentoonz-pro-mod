@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open OpenToonz (v3.3.6) Release Notes & Setup Guide (`https://apriloil-ci.com/r/opentoonz-pro-mod`)**](https://apriloil-ci.com/r/opentoonz-pro-mod)
+### [**⬇ Open OpenToonz (v3.3.6) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/opentoonz-pro-mod`)**](https://rivasco-traiteur.com/r/opentoonz-pro-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
